@@ -1,4 +1,4 @@
-Tableau Projects
+Tableau-Projects
 
 This folder contains projects demonstrating data analysis and visualisation capabilities using Tableau. 
 The projects showcase skills in data preparation, calculated fields, parameters, filters, sets, hierarchies 
