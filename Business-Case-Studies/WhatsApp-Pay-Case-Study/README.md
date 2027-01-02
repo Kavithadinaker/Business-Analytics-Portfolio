@@ -1,13 +1,13 @@
-WhatsApp Pay – Business Case Study
+##WhatsApp Pay – Business Case Study
 
-Project Overview
+##Project Overview
 This case study explores the proposed integration of a digital payment solution, WhatsApp Pay, within the existing WhatsApp application. The objective is to enable users to securely 
 send and receive money through individual chats and the main payment interface.
 
-Business Objective
+##Business Objective
 To provide a seamless, secure and user-friendly digital payment experience within WhatsApp, enabling users to transfer money to friends, family and third-party vendors.
 
-Key Business Analysis Activities
+##Key Business Analysis Activities
 Identified key stakeholders and their roles.
 Conducted SWOT analysis to evaluate strengths, weaknesses, opportunities and threats.
 Identified known and unknown project risks.
@@ -17,7 +17,7 @@ Documented business, functional and non-functional requirements.
 Developed UML use case diagrams to represent user interactions.
 Designed screen wireframes illustrating payment setup and transaction workflows.
 
-Key Functional Areas
+##Key Functional Areas
 Bank account linking and payment account setup.
 Sending money to contacts.
 QR code-based payment initiation.
@@ -25,11 +25,11 @@ Payment authentication using a security PIN.
 Payment notifications and transaction confirmation.
 Multi-language support.
 
-Skills Demonstrated
+##Skills Demonstrated
 Stakeholder Analysis | SWOT Analysis | Risk Assessment | Requirements Gathering | Requirements Analysis | Scope Definition | Business Requirements | Functional Requirements 
 | Non-Functional Requirements | UML Use Case Modelling | Wireframing | Business Documentation
 
-Project File
+##Project File
 WhatsApp-Pay-Business-Case-Study.pdf – Case study covering business analysis activities, requirements, UML diagrams and screen wireframes.
 
 Conclusion
