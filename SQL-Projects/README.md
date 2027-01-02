@@ -5,10 +5,10 @@ ranking, views and indexing. The project explores employee performance ratings, 
 business insights and optimise query performance.
 
 ## Key SQL Concepts
-Data retrieval using SELECT statements.
-Filtering and sorting using WHERE and ORDER BY.
-Aggregate functions and GROUP BY.
-JOIN operations.
-Window functions using RANK and DENSE_RANK.
-Views for reusable query results.
-Indexing and query performance analysis using EXPLAIN and ANALYZE.
+- Data retrieval using SELECT statements.
+- Filtering and sorting using WHERE and ORDER BY.
+- Aggregate functions and GROUP BY.
+- JOIN operations.
+- Window functions using RANK and DENSE_RANK.
+- Views for reusable query results.
+- Indexing and query performance analysis using EXPLAIN and ANALYZE.
